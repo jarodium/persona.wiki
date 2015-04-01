@@ -11,7 +11,7 @@ Some acronyms first:
 
 ## Person Definition
 
-### Birth
+### Person
 
 1. Name
 2. Date of Birth
@@ -26,16 +26,42 @@ Some acronyms first:
 
     > Health Care System Nr (*MNA*)
 
+    > Current known address
+
 4. Biological Traits
     
     > DNA ( Full DNA sequence or sequences for this individual )
 
     > 1. Known Disease Predisposition
 
-    > Gender
-
-    > Facial Traits
+    > 2. [INCOMPLETE]
 
     > Blood
     
     > 1. Type
+
+    > 2. [INCOMPLETE]
+
+5. Physical Traits
+
+    > Weight
+
+    > Height
+
+    > Gender
+
+    > Body Features
+
+    > 1. Birthmarks
+    
+    > 2. Injuries
+    
+    > 3. Scars
+    
+    > 4. Head Traits
+        
+    >    1. Face
+
+    >    2. Ears
+
+    >    3. Teeth   
