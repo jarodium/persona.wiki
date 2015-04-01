@@ -5,9 +5,7 @@ Please note this is a concept project at this time.
 
 [The Concept](The-concept)
 
-[Overview](overview)
+[Overview](Overview)
 
-[The Hardware](hardware)
-
-[The Software](software)
+[The Data](The-data)
 
