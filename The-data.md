@@ -12,3 +12,4 @@ Not all would be listed here, as at this time i'm only one person working on the
 3. Citizen
 
     > ID Card Nr
+    VAT Number
