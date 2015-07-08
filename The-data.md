@@ -80,4 +80,11 @@ Some acronyms first:
 
     >    7. Eyes
          >    1. Color
-         >    2. Shape   
+         >    2. Shape
+    > 5. Trunk
+
+    >    1. Heart
+         >    1. Known diseases / condition
+    >    2. Lungs
+         >    1. Know diseases / condition
+    >    3.Digestive System
