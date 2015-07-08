@@ -72,6 +72,8 @@ Some acronyms first:
 
          >    1. Style
 
+         >    2. Color
+
     >    6. Hair
 
          >    1. Color
