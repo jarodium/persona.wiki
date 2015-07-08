@@ -65,3 +65,21 @@ Some acronyms first:
     >    2. Ears
 
     >    3. Teeth   
+
+    >    4. Lips
+
+    >    5. Beard   
+
+         >    1. Style
+
+    >    6. Hair
+
+         >    1. Color
+
+         >    2. Style     
+
+    >    7. Eyes
+ 
+         >    1. Color
+
+         >    2. Style     
