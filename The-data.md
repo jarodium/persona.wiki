@@ -44,6 +44,8 @@ Some acronyms first:
 
 5. Physical Traits
 
+    > Race
+
     > Weight
 
     > Height
@@ -73,13 +75,9 @@ Some acronyms first:
          >    2. Color
 
     >    6. Hair
-
          >    1. Color
-
          >    2. Style     
 
     >    7. Eyes
- 
          >    1. Color
-
-         >    2. Style     
+         >    2. Shape   
