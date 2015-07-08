@@ -70,7 +70,7 @@ Some acronyms first:
 
     >    5. Beard   
          >    1. Style
-              2. Color
+         >    2. Color
 
     >    6. Hair
 
