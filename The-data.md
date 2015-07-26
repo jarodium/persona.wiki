@@ -85,6 +85,8 @@ Some acronyms first:
 
     >    1. Heart
          >    1. Known diseases / condition
+
     >    2. Lungs
          >    1. Know diseases / condition
-    >    3.Digestive System
+
+     >    3.Digestive System
