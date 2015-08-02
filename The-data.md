@@ -89,4 +89,6 @@ Some acronyms first:
     >    2. Lungs
          >    1. Know diseases / condition
 
-    >    3.Digestive System
+    >    3.Digestive System...
+
+A person's biology can create too many derivations to assertive, but by obtaining medical data from a country's medical portal, such as one like Portal da Saúde in Portugal, there is a possibility to monitor this data as Hospitals, Clinics and other healthcare facilities feed the data to it.
