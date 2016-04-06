@@ -11,4 +11,4 @@ Some acronyms first:
 
 Data Definitions
 
-* <Person>Persona</Person>
+* [Person](Person)
