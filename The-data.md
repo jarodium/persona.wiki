@@ -9,3 +9,6 @@ Some acronyms first:
 
 **MNA**: Might not available at first
 
+Data Definitions
+
+* <Person>Persona</Person>
