@@ -3,8 +3,6 @@ Welcome to the Persona Project Wiki
 Please note this is a concept project at this time.
 
 
-[The Concept](The-concept)
-
-[Overview](Overview)
-
-[The Data](The-data)
+1. [The Concept](The-concept)
+2. [Overview](Overview)
+3. [The Data](The-data)
