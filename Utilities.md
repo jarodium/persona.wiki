@@ -18,4 +18,26 @@ This section will try to identify useful data for each of these utilities.
 
     > Contract Charges ( price that electricity is charged at. )
 
-    >    > x
+    >    > This requires a structure suitable to each company's pricing table
+
+2. Counting ( this is current account of used electricity. This will be updated from the electrical counter automatically )
+
+    > Number ( current number )
+
+    > Date
+
+3. Payments
+
+    > Date
+
+    > Curr Number ( current number )
+
+    > Prev Number ( previous number )
+
+    > Difference ( current value to charge )
+
+    > Paid for
+
+    > Paid with ( Money, Paypal, Bank Transfer, etc )
+
+    >    > The reason for this to exist is to promptly answer the question "How did I pay for this?"
