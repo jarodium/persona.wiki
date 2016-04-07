@@ -4,7 +4,7 @@ By definition, utilities is something that makes our household to work, water, e
 
 This section will try to identify useful data for each of these utilities.
 
-## Electricity
+## Electricity ( can be applied to others like Water, Phone Bills, etc )
 
 1. Contract ( there can be several contracts made, but no more than one can be ongoing )
 
@@ -19,6 +19,8 @@ This section will try to identify useful data for each of these utilities.
     > Contract Charges ( price that electricity is charged at. )
 
     >    > This requires a structure suitable to each company's pricing table
+
+    > Payment priority ( may be helpful to finance applications )
 
 2. Counting ( this is current account of used electricity. This will be updated from the electrical counter automatically )
 
