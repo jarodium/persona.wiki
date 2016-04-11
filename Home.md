@@ -1,6 +1,6 @@
 Welcome to the Persona Project Wiki
 
-Please note this is a concept project at this time.
+Please note this is a concept project.
 
 
 1. [The Concept](The-concept)
