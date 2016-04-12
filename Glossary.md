@@ -1,0 +1,1 @@
+PiHome Assigned Bank Account ( intended to be an account, bank API provided, that families deposit/withdraw money to make automated payments )
