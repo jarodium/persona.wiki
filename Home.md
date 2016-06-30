@@ -10,6 +10,7 @@ Contributions are accepted in the form of:
 * Questions
 * Proposing changes to schemas presented at this wiki and/or Persona related repos at Github.
 * Hardware and Software ( & code ) Donations are most welcome, but please send me an issue ticket, and I will reply to discuss how Software ( & code ) is to be developed.
+* Buy me a coffee. It costs 50 eurocents and I would apreciate the gesture. ( send me a message and I will send you my PayPal account e-mail )
 
 Persona is, for now, an Open Source Project for the World, in the hopes that facilitates greater interactions with Public Services, save some the precious time we Humans spend on routine tasks or even other tasks that consumes us greatly.
 
