@@ -19,5 +19,7 @@ The Persona Project is for Portuguese Citizens at this time. It can be adapted t
 Personally I believe that developing such project, not only give me a wide range vision of the world's available technology, but also a know how, which, some years ago was not available to the average developer.
 
 Thank you for your time, because it is also important.
+
 Best regards
+
 jarodium
